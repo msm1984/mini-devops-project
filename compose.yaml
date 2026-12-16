@@ -1,5 +1,6 @@
 services:
   web:
+    #image: mohammadsadeghmontazeri/devops-fastapi-webapp:latest
     build:
       context: .
       dockerfile: Dockerfile
@@ -7,7 +8,7 @@ services:
     ports:
       - "8080:5000"
     environment:
-      TZ: ${TZ:-Europe/Berlin}
+      TZ: ${TZ:-Asia/Tehran}
       PYTHONUNBUFFERED: "1"
     volumes:
       - ./config/colors.json:/app/config/colors.json:ro
